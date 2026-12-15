@@ -112,3 +112,355 @@ em {
 .muted {
     color: var(--muted);
 }
+
+/* Header */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(247, 245, 239, .94);
+    border-bottom: 1px solid rgba(38, 61, 50, .09);
+    backdrop-filter: blur(16px);
+}
+
+.header-inner {
+    min-height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+/* Practice branding */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    font-size: 1.02rem;
+    line-height: 1.2;
+    letter-spacing: -.02em;
+}
+
+.brand-copy small {
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: .62rem;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: .9rem;
+    font-weight: 600;
+    transition: color .2s;
+}
+
+nav a:hover {
+    color: var(--forest);
+}
+
+nav .nav-cta {
+    padding: 12px 19px;
+    background: var(--forest);
+    color: #fff;
+    border-radius: 2px;
+}
+
+nav .nav-cta:hover {
+    background: var(--gold);
+    color: var(--forest);
+}
+
+/* Mobile menu button */
+.menu-btn {
+    display: none;
+    border: 1px solid var(--line);
+    background: transparent;
+    padding: 9px 13px;
+    color: var(--forest);
+    border-radius: 2px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 13px 23px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: .88rem;
+    letter-spacing: .01em;
+    border: 1px solid transparent;
+    transition: transform .25s, background .25s, box-shadow .25s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(29, 48, 40, .14);
+}
+
+.btn-primary {
+    background: var(--forest);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--gold);
+    color: var(--forest);
+}
+
+.btn-outline {
+    border-color: var(--forest);
+    color: var(--forest);
+}
+
+.btn-outline:hover {
+    background: var(--forest);
+    color: white;
+}
+
+.btn-light {
+    background: var(--paper);
+    color: var(--forest);
+}
+
+/* Text links */
+.text-cta {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    color: var(--forest);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+.text-cta span {
+    color: var(--gold);
+    transition: transform .2s;
+}
+
+.text-cta:hover span {
+    transform: translateX(4px);
+}
+
+/* Homepage hero */
+.home-hero {
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    padding: 76px 0 86px;
+}
+
+.hero-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.04fr .96fr;
+    align-items: center;
+    gap: 7.5%;
+}
+
+.hero-copy {
+    padding: 20px 0;
+}
+
+.hero-copy h1 {
+    max-width: 700px;
+    margin-bottom: 25px;
+}
+
+.hero-intro {
+    max-width: 590px;
+    color: var(--muted);
+    font-size: 1.08rem;
+    line-height: 1.85;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.hero-credentials {
+    margin: 27px 0 0;
+    color: var(--muted);
+    font-size: .78rem;
+}
+
+.hero-credentials span {
+    color: var(--gold);
+    padding: 0 5px;
+}
+
+/* Hero image */
+.hero-portrait {
+    position: relative;
+    justify-self: end;
+    width: min(100%, 470px);
+    height: 590px;
+    overflow: hidden;
+    border-radius: 220px 220px 4px 4px;
+    background: var(--sage);
+    box-shadow: var(--shadow);
+}
+
+.hero-portrait:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        transparent 58%,
+        rgba(18, 34, 27, .55)
+    );
+}
+
+.hero-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 10%;
+}
+
+/* Orange appointment buttons */
+nav .nav-cta,
+.btn.contact-action,
+.btn-primary {
+    background: #b94d16;
+    color: #fff;
+}
+
+nav .nav-cta:hover,
+.btn.contact-action:hover,
+.btn-primary:hover {
+    background: #963b0e;
+    color: #fff;
+}
+
+/* Dark green homepage hero */
+.reference-hero {
+    background: #14433c;
+    color: #fff;
+    font-family: 'DM Sans', Arial, sans-serif;
+    padding: 105px 0 88px;
+}
+
+.reference-hero .hero-grid {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 7%;
+    max-width: 1040px;
+}
+
+.reference-hero .hero-copy {
+    padding: 0;
+}
+
+.reference-hero h1 {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: -.025em;
+    font-size: clamp(2.8rem, 5.2vw, 4rem);
+    margin-bottom: 24px;
+}
+
+.reference-hero .eyebrow {
+    color: #f4ac40;
+    font-size: .82rem;
+    letter-spacing: .1em;
+}
+
+.reference-hero .hero-intro {
+    color: #e0eeeb;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.reference-hero .hero-actions {
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* Hero buttons */
+.reference-hero .btn {
+    border-radius: 999px;
+    font-size: .95rem;
+    min-height: 54px;
+    padding: 12px 23px;
+}
+
+.reference-hero .btn-primary {
+    background: #f4aa3c;
+    color: #18251e;
+}
+
+.reference-hero .btn-primary:hover {
+    background: #ffc16a;
+}
+
+.reference-hero .btn-outline {
+    border: 2px solid #fff;
+    color: #fff;
+    background: transparent;
+}
+
+.reference-hero .btn-outline:hover {
+    background: #ffffff18;
+}
+
+.reference-hero .hero-credentials {
+    color: #d3e4e0;
+    font-size: .83rem;
+    margin-top: 30px;
+}
+
+/* Circular practice logo */
+.reference-hero .reference-logo {
+    width: 100%;
+    max-width: 410px;
+    height: auto;
+    aspect-ratio: 1;
+    border: 8px solid #f4f5f3;
+    border-radius: 50%;
+    box-shadow: none;
+    background: #eee;
+    justify-self: center;
+}
+
+.reference-logo:after {
+    display: none;
+}
+
+.reference-logo img {
+    object-fit: cover;
+    object-position: center;
+}
