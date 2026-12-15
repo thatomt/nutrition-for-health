@@ -1522,3 +1522,380 @@ details[open] summary:after {
     min-height: 54px;
     padding: 12px 23px;
 }
+
+/* Footer */
+.site-footer {
+    padding: 30px 0;
+    background: #1d3028;
+    color: rgba(255, 255, 255, .72);
+    font-size: .78rem;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.footer-inner p {
+    margin: 0;
+}
+
+.footer-inner p span {
+    color: var(--gold);
+    padding: 0 4px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+
+/* Responsive layouts */
+@media(max-width:900px) {
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 5%;
+    }
+
+    .hero-portrait {
+        height: 500px;
+    }
+
+    .three-col,
+    .service-preview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .personal-grid,
+    .about-person-grid {
+        gap: 6%;
+    }
+
+    .service-detail {
+        gap: 4%;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:700px) {
+    .wrap {
+        width: min(100% - 36px, 600px);
+    }
+
+    .header-inner {
+        min-height: 72px;
+    }
+
+    .brand img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-copy {
+        font-size: .92rem;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 12px 22px 20px;
+        background: var(--cream);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        padding: 12px 0;
+    }
+
+    nav .nav-cta {
+        text-align: center;
+        margin-top: 8px;
+        padding: 12px;
+    }
+
+    .home-hero {
+        padding: 45px 0 58px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+
+    .hero-copy {
+        padding: 0;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(3rem, 13vw, 4.5rem);
+    }
+
+    .hero-intro {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        gap: 18px;
+    }
+
+    .hero-portrait {
+        justify-self: center;
+        width: min(100%, 390px);
+        height: 480px;
+    }
+
+    .intro-band-inner {
+        min-height: unset;
+        padding: 20px 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 13px;
+    }
+
+    .intro-band span {
+        display: none;
+    }
+
+    .intro-band p {
+        font-size: .65rem;
+    }
+
+    .section-pad,
+    .personal-section,
+    .contact-section,
+    .about-main {
+        padding: 68px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .three-col,
+    .service-preview-grid,
+    .personal-grid,
+    .about-person-grid,
+    .contact-grid,
+    .value-grid,
+    .booking .wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .image-card>img {
+        height: 230px;
+    }
+
+    .image-card-body p {
+        min-height: 0;
+    }
+
+    .personal-grid,
+    .about-person-grid {
+        gap: 32px;
+    }
+
+    .personal-image {
+        height: 420px;
+        max-width: 340px;
+    }
+
+    .personal-copy {
+        padding-bottom: 10px;
+    }
+
+    .service-preview {
+        min-height: 300px;
+    }
+
+    .closing-cta {
+        padding: 70px 0;
+    }
+
+    .page-intro {
+        padding: 60px 0 48px;
+    }
+
+    .page-intro h1 {
+        font-size: clamp(2.9rem, 12vw, 4.3rem);
+    }
+
+    .services-page-section {
+        padding: 48px 0 65px;
+    }
+
+    .service-list {
+        gap: 30px;
+    }
+
+    .service-detail {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding-bottom: 30px;
+    }
+
+    .service-detail:nth-child(even) .service-detail-image {
+        order: 0;
+    }
+
+    .service-detail-image {
+        height: 250px;
+    }
+
+    .service-detail ul {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 12px;
+    }
+
+    .service-detail li {
+        font-size: .83rem;
+    }
+
+    .service-notes {
+        margin-top: 28px;
+    }
+
+    .about-person-image {
+        height: 460px;
+        max-width: 350px;
+    }
+
+    .contact-grid {
+        gap: 35px;
+    }
+
+    .contact-bottom {
+        padding: 60px 0;
+    }
+
+    .contact-bottom-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .steps,
+    .audience,
+    .legal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking .wrap {
+        gap: 30px;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+
+    section {
+        padding: 58px 0;
+    }
+}
+
+
+@media(max-width:700px) {
+    .page-hero {
+        padding: 60px 0 48px;
+    }
+
+    .page-hero h1 {
+        font-size: clamp(2.9rem, 12vw, 4.3rem);
+    }
+}
+
+@media(max-width:700px) {
+    .reference-hero {
+        padding: 58px 0;
+    }
+
+    .reference-hero .hero-grid,
+    .reference-contact .wrap {
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+
+    .reference-hero .reference-logo {
+        max-width: 300px;
+    }
+
+    .reference-contact {
+        padding: 55px 0;
+    }
+
+    .reference-hero h1 {
+        font-size: clamp(2.6rem, 10vw, 3.5rem);
+    }
+}
+
+@media(max-width:700px) {
+    .home-services {
+        padding: 58px 0;
+    }
+
+    .home-services .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .home-services .image-card:last-child {
+        display: flex;
+    }
+
+    .home-services .image-card:last-child>img {
+        height: 230px;
+        min-height: 0;
+    }
+
+    .home-services .image-card:last-child .image-card-body {
+        padding: 24px;
+    }
+
+    .home-services .image-card:last-child h3 {
+        font-size: 1.22rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .approach-section {
+        padding: 48px 0;
+    }
+
+    .approach-panel {
+        grid-template-columns: 1fr;
+        padding: 28px 22px;
+        gap: 30px;
+    }
+}
