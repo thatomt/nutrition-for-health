@@ -2006,3 +2006,37 @@ details[open] summary:after {
         transform: none;
     }
 }
+
+/* Final navigation refinements */
+nav .nav-cta {
+    border-radius: 30px;
+}
+
+.menu-btn {
+    border-radius: 8px;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #b78b55;
+    outline-offset: 4px;
+}
+
+/* Keep focused content visible */
+[data-reveal].reveal-ready:focus-within {
+    opacity: 1;
+    transform: none;
+}
+
+/* Tablet navigation spacing */
+@media (min-width: 701px) and (max-width: 1100px) {
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: .85rem;
+    }
+}

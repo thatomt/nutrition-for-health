@@ -63,8 +63,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }, {
-        threshold: .12,
-        rootMargin: '0px 0px -35px 0px'
+        threshold: .01,
+        rootMargin: '0px 0px -15px 0px'
     });
 
     targets.forEach(el => {
