@@ -1899,3 +1899,110 @@ details[open] summary:after {
         gap: 30px;
     }
 }
+
+/* Floating WhatsApp button */
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 80;
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #20bd67;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .25);
+}
+
+.whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* Scroll reveal animations */
+[data-reveal].reveal-ready {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .75s ease, transform .75s cubic-bezier(.2, .7, .2, 1);
+}
+
+[data-reveal].reveal-ready.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Homepage animations */
+.hero-copy {
+    animation: heroEnter .85s ease both;
+}
+
+.hero-portrait {
+    animation: portraitEnter 1s .12s ease both;
+}
+
+@keyframes heroEnter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes portraitEnter {
+    from {
+        opacity: 0;
+        transform: translateY(22px) scale(.985);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Mobile WhatsApp button */
+@media (max-width: 700px) {
+    .whatsapp-float {
+        right: 17px;
+        bottom: 17px;
+        width: 56px;
+        height: 56px;
+    }
+
+    .whatsapp-float svg {
+        width: 29px;
+        height: 29px;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    [data-reveal].reveal-ready {
+        opacity: 1;
+        transform: none;
+    }
+}
